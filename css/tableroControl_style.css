@@ -1,0 +1,1436 @@
+
+@charset 'utf-8';
+:root
+{
+    borde-linea{ border: 1px solid white};
+    borde-Tablero{ border: 2px solid white};
+    fondoPUNTOS{ #13a8ff;};
+    fondoRenglonTablero{ transparent;};
+    fondoTablero{ transparent;};
+}
+
+
+.ClaseAmarillo{background-color: #efff00;}
+.ClaseRojo{background-color: #ff0000;}
+.ClaseVerde{background-color: #27ff00;}
+
+
+#ClubLocal{max-width: 50%;}
+
+
+.listaAccesos
+{
+        /*bordes redondeados*/
+            border: 1px solid #000000;
+            -moz-border-radius: 7px;
+            -webkit-border-radius: 7px;
+        /*bordes redondeados*/	
+        background-image: radial-gradient(circle at 82.03% 35.07%, #ffee7b 0, #ffd45f 25%, #f2b53c 50%, #e19613 75%, #d57b00 100%);
+        color: #fff;
+        padding-top: 6rem;
+        padding-bottom: 0.5rem;
+         box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+         margin: -1rem; 
+}	
+
+.botonPequenio{
+	/*bordes redondeados*/
+		border: 1px solid #000000;
+		-moz-border-radius: 7px;
+		-webkit-border-radius: 7px;
+	/*bordes redondeados*/		    
+	background-color:#289ed7;
+	color:#fff;
+	width:5em;
+	height: 2em;
+}
+
+
+
+.itfotos1{ grid-area: itfotos1;}
+.itfotos2{ grid-area: itfotos2;}
+.itfotos3{ grid-area: itfotos3;}
+
+.itemAcceso1{
+
+    display:grid;
+	grid-template-areas: 'itfotos1 itfotos2 itfotos3';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 2rem;
+    margin: 2rem;
+    padding: 0.2rem;
+}
+
+
+.ita1A{ grid-area: ita1A;   margin: 0.4rem;}
+.ita2A{ grid-area: ita2A;   margin: 0.4rem;}
+    .ita22A{ grid-area: ita22A;   margin: 0.4rem;}
+    .ita22A SELECT { width: 100%;}
+.ita3A{
+     grid-area: ita3A;   margin: 0.4rem;
+     display: flex;
+     flex-direction: column;
+     flex-wrap: nowrap;
+     justify-items: auto;
+}
+.ita4A{ 
+    grid-area: ita4A;
+
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    grid-gap: 2rem;
+   margin: 0.4rem;
+}
+
+.itemAcceso1A{
+    display:grid;
+	grid-template-areas: 'ita1A ita2A ita22A ita22A'
+                         'ita3A ita3A ita3A ita3A'
+                         'ita4A ita4A ita4A ita4A';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 0.2rem;
+    margin: 2rem;
+
+}
+/* GRILLA DE EQUIPOS CARGADOS DDEL AÑO*/
+.itequipo1A{ grid-area: itequipo1A;}
+.itequipo2A{ grid-area: itequipo2A;}
+    .itequipo3A{ grid-area: itequipo3A;}
+.itequipo4A{ grid-area: itequipo4A;}
+.itequipo5A{ grid-area: itequipo5A;}
+
+
+.itemAccesoEquipos1A{
+    display:grid;
+	grid-template-areas: 'itequipo1A itequipo2A itequipo3A itequipo4A'
+                         'itequipo5A itequipo5A itequipo5A itequipo5A';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+     background-color: #040c31;
+     color:#fff;
+     grid-gap: 2rem;
+    padding: 1rem;
+}
+/* GRILLA DE EQUIPOS CARGADOS DDEL AÑO*/
+
+.itequipo1{ grid-area: itequipo1;}
+.itequipo2{ grid-area: itequipo2;}
+.itequipo2 .colegioSel {width: 100%;}
+.itequipo3{ grid-area: itequipo3;}
+.itequipo4{ grid-area: itequipo4;}
+
+.itemAcceso2{
+    display:grid;
+	grid-template-areas: 'itequipo1 itequipo2 itequipo3' 'itequipo4 itequipo4 itequipo4';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 2rem;
+    margin: 2rem;
+}
+
+.itemAcceso3{
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+   background-color:white;
+   color:#040c31;
+   grid-gap: 2rem;
+   margin: 2rem;
+
+
+}
+
+.itemAcceso4{
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+   background-color:white;
+   color:#040c31;
+   grid-gap: 2rem;
+   margin: 2rem;
+
+
+}
+
+/*INDEX  GRILLA, TITULO**/
+.itemtitulo1{grid-area: itemtitulo1;}
+.itemtitulo2{grid-area: itemtitulo2;}
+.itemtitulo3{grid-area: itemtitulo3;}
+
+.grillaTitulo{
+	display:grid;
+	grid-template-areas: 'itemtitulo1' 'itemtitulo2' 'itemtitulo3';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+
+
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+.itemcambioanio1{grid-area: cambioanio1;}
+.itemcambioanio2{grid-area: cambioanio2;}
+.itemcambioanio3{grid-area: cambioanio3;}
+
+.itemcambioanio31{grid-area: cambioanio31;}
+.itemcambioanio4{grid-area: cambioanio4;}
+
+
+.grillaCambioAnio{
+	display:grid;
+	grid-template-areas: 'cambioanio1 cambioanio2 cambioanio3' 
+                         'cambioanio31 cambioanio4 cambioanio4';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+
+
+.icono1{grid-area: 'icon1';}
+.icono2{grid-area: 'icon2';}
+.icono3{grid-area: 'icon3';}
+.icono4{grid-area: 'icon4';}
+.icono5{grid-area: 'icon5';}
+.icono6{grid-area: 'icon6';}
+.icono7{grid-area: 'icon7';}
+.icono8{grid-area: 'icon8';}
+.icono9{grid-area: 'icon9';}
+
+.iconosFunciones
+{
+	display: grid;
+	grid-template-areas: 'icon1 icon2 icon3 icon4' 'icon5 icon6 icon7 icon8 ';
+	color: #130d2d;
+	background-color: #fff;
+	margin-top: 1em;
+	padding: auto;
+    grid-gap: 0rem;
+}
+
+.iconosFunciones DIV
+{
+	/*bordes redondeados*/
+		border: 1px solid #000000;
+		-moz-border-radius: 7px;
+		-webkit-border-radius: 7px;
+	/*bordes redondeados*/		    
+	width: 7em;
+	height: 3em;
+	font-style: italic;
+	text-align: center;
+	vertical-align: middle;
+}
+
+.itgReQ1{grid-area: itgreq1;}
+.itgReQ2{grid-area: itgreq2;}
+
+.grillaEquipos22{
+    display: grid;
+    grid-template-areas: 'itgreq1' 'itgreq2';
+    /*bordes redondeados*/
+    border: 1px solid #000000;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border-radius: 7px;
+   /*bordes redondeados*/	
+   height: auto;	    
+   padding: 1rem;
+
+}
+
+.GridCatNomExCant{
+    display: flex;
+    flex-direction:column;
+    gap: 0.2rem;
+    justify-content:flex-end;
+    align-items:start;
+    margin-bottom: 1em;
+ }
+.GridCatNomExCant DIV{
+    display: flex;
+    flex-direction:column;
+    gap: 0.2rem;
+    justify-content:flex-end;
+    align-items:start;
+     flex-wrap:wrap; 
+    /* configuracion FLEX */
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: #ffa600;
+        color: #040c31;
+        /* margin: 1rem; */
+    /* configuracion general de la clase */
+}
+
+
+
+.GridCatNomCant{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    align-items: center;
+    width: 100%;
+}
+.GridCatNomCant DIV{
+    background-color: #007cff;
+    color: #ffffff;
+	/*bordes redondeados*/
+    border: 1px solid #fff;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+   /*bordes redondeados*/	
+   height: 2em;
+
+}
+
+/* aca deberia arreglarse la pantalla grande */
+/* INICIO DEL ESTILO DEL FORMULARIO PARA LA CARGA MULTIPLE DE PARTIDOS */
+
+.FormCargaPartidos
+{
+        /* configuracion general de la clase */
+            box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+            border-radius: 5px;
+            background-color: white;
+            color: #040c31;
+            margin-top: 10em;            
+            margin-left: 0px;
+            margin-right: 0px;
+        /* configuracion general de la clase */
+}
+
+.ForMultiplesPartidos
+    {
+        /* configuracion general de la clase */
+            box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+            border-radius: 5px;
+            background-color: white;
+            color: #040c31;
+            margin-left: 2rem;
+            margin-right: 2rem;
+        /* configuracion general de la clase */
+
+    }
+
+    .Botonera
+    {
+        /* configuracion FLEX */
+        display: flex;
+        flex-direction:row;
+        gap: 2rem;
+        justify-content:flex-end;
+        align-items: center;
+        flex-wrap: nowrap;
+        /* configuracion FLEX */
+        /* configuracion general de la clase */
+            box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+            border-radius: 5px;
+            background-color: white;
+            color: #040c31;
+            margin: 1rem;
+        /* configuracion general de la clase */
+
+    }
+    
+
+    .DatosPartido
+    {
+        /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        /* margin: 1rem; */
+    /* configuracion general de la clase */
+
+    }
+    
+    .CabeceraGestionPartido
+    {
+        /* configuracion FLEX */    
+            justify-content:center;
+            align-items: center;
+            display: flex;
+            flex-direction:column;
+            gap: 0.5rem;
+            flex-wrap: nowrap;
+        /* configuracion FLEX */
+        /* configuracion general de la clase */
+            box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+            border-radius: 5px;
+            background-color: white;
+            color: #040c31;
+            margin: 1rem;
+        /* configuracion general de la clase */
+    }
+
+    .Cabecera
+    {
+        /* configuracion FLEX */    
+            justify-content:center;
+            align-items: center;
+            display: flex;
+            flex-direction:row;
+            gap: 2rem;
+            flex-wrap: nowrap;
+        /* configuracion FLEX */
+        /* configuracion general de la clase */
+            box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+            border-radius: 5px;
+            background-color: white;
+            color: #040c31;
+            margin: 1rem;
+        /* configuracion general de la clase */
+    }
+    .SetMaximosGrid
+    {
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+    }
+
+    .Botonera .btnCabecera
+    {
+        font-size: 30px;
+        font-weight: 150;
+        padding: 3px;
+        text-decoration: none;
+        color: #fff;
+        border: 2px solid #0016b0;
+        border-radius: 6px;
+        background: #ed12a4;
+        box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);    
+    }
+
+    .Botonera .btnCabecera:hover
+    {
+    background-color: goldenrod;
+    }
+
+    .Botonera .btnNoCabecera
+    {
+        font-size: 18px;
+        font-weight: 150;
+        padding: 3px;
+        text-decoration: none;
+        color: #fff;
+        border: 2px solid #0016b0;
+        border-radius: 6px;
+        background: #22c1e4;;
+        box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);    
+    }
+
+    .Botonera .btnNoCabecera:hover
+    {
+        background-color: goldenrod;
+    }
+
+    .DatosPartidoDetalle
+    {
+        /* configuracion FLEX */    
+        justify-content:center;
+        align-items: center;
+
+        flex-direction:row;
+        flex-wrap: nowrap;
+    /* configuracion FLEX */
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        /* configuracion general de la clase */
+    }
+
+    .DatosPartidoDetalle SELECT{height: 3em;}
+
+    .itemDatosPartidoDetalle
+    {
+        
+        /* configuracion FLEX */    
+        justify-content:center;
+        align-items: center;
+        display: flex;
+        flex-direction:column;
+        gap: 2rem;
+        flex-wrap: nowrap;
+    /* configuracion FLEX */
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: rgb(78, 135, 189);
+        color: #040c31;
+        margin-bottom: 1em;
+        /* configuracion general de la clase */
+
+    }
+
+    .fechapartido
+    {
+        width: 95%;
+        display: grid; 
+        grid-template-columns: 35% 65%;
+        /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: rgb(233 62 200);
+        color: #040c31;
+        padding: 1rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+        /* configuracion general de la clase */
+    }
+
+    .renHC1{grid-area: renHC1;}
+    .renHC2{grid-area: renHC2;}
+    .renHC3{grid-area: renHC3;}
+    .renHC4{grid-area: renHC4;}
+    .renHC5{grid-area: renHC5;}
+    .renHC6{grid-area: renHC6;}
+    .renHC7{grid-area: renHC7;}
+    .renHC8{grid-area: renHC8;}
+    .renHC9{grid-area: renHC9;}
+        .renHC91{grid-area: renHC91;}
+    .renHC10{grid-area: renHC10;}
+        .renHC101{grid-area: renHC101;}
+
+        .renHC11{grid-area: renHC11;}
+        .renHC12{grid-area: renHC12;}
+        .renHC13{grid-area: renHC13;}
+        .renHC14{grid-area: renHC14;}
+    
+        .renglonHoraCat
+    {
+        width: 95%;
+    display: grid; 
+        grid-template-areas: 'renHC1 renHC2 renHC3 renHC4'
+                            'renHC5 renHC6 renHC7 renHC8'
+                            'renHC9 renHC91 renHC10 renHC101'
+                            'renHC11 renHC11 renHC12 renHC12'
+                            'renHC13 renHC13 renHC14 renHC14';
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        padding: 1rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+    }
+
+    .renEQ1{grid-area: renEQ1;}
+    .renEQ2{grid-area: renEQ2;}
+    .renEQ3{grid-area: renEQ3;}
+    .renEQ4{grid-area: renEQ4;}
+    .renEQ5{grid-area: renEQ5;}
+    .renEQ6{grid-area: renEQ6;}
+    .renEQ7{grid-area: renEQ7;}
+    .renEQ8{grid-area: renEQ8;}
+    
+    .renglonEquiposABM{
+        width: 95%;
+        display: grid; 
+        grid-template-areas: 'renEQ1 renEQ2 renEQ4 renEQ5' 
+                             'renEQ3 renEQ3 renEQ6 renEQ6';
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        padding: 0.5rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+    }
+
+    .renglonEquipos
+    {
+        width: 95%;
+    display: grid; 
+        grid-template-areas: 'renEQ1 renEQ2 renEQ3 renEQ4 renEQ5 renEQ6';
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        padding: 1rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+    }
+
+    .renglonUbicacionABM{
+        display: grid; 
+        width: 95%;
+        grid-template-areas: 'renUB8 renUB8 renUB9 renUB9'
+                             'renUB10 renUB10 renUB11 renUB11'
+                             'renUB5 renUB6 renUB1 renUB2'
+                             'renUB3 renUB3 renUB4 renUB4 ';
+        /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        padding: 1rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+        /* configuracion general de la clase */
+
+    }
+
+    .renglonUbicacion
+    {
+        display: grid; 
+        width: 95%;
+        grid-template-areas: 'renUB1 renUB2 renUB3 renUB4 renUB5 renUB6';
+        /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        padding: 1rem;
+        /* margin TOP LEFT BOTTOM RIGHT */
+        /* configuracion general de la clase */
+    }
+
+    .renUB8{grid-area: renUB8;}
+    .renUB9{grid-area: renUB9;}
+    .renUB10{grid-area: renUB10;}
+    .renUB11{grid-area: renUB11;}
+
+
+    .renUB1{grid-area: renUB1;}
+    .renUB2{grid-area: renUB2;}
+    .renUB3{grid-area: renUB3;}
+    .renUB4{grid-area: renUB4;}
+    .renUB5{grid-area: renUB5;}
+    .renUB6{grid-area: renUB6;}
+
+
+    .inputSets{width: 3em;height: 2em;}
+    .Division
+    {
+        /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        margin: 0.4rem;
+        width: 100%;
+    /* configuracion general de la clase */
+    }
+
+    .Division LABEL{ display: inline; width: 2rem;}
+    .Division SELECT{width: 50%;}
+    /* aca deberia arreglarse la pantalla grande */
+/* FIN DEL ESTILO DEL FORMULARIO PARA LA CARGA MULTIPLE DE PARTIDOS */
+
+
+/* TAMAÑO GRANDE DE PANTALLA */
+/* ESTILOS PARA CHECKBOXES DE CATEGORIAS */
+.containerCheckboxCategorias {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 0.8rem !important;
+    background-color: #007cff !important;
+    padding: 0.7rem 1rem !important;
+    border-radius: 5px !important;
+    align-items: center !important;
+    overflow-x: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #ffffff;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    height: auto !important;
+    padding: 0 !important;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #ffffff;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"]:hover {
+    transform: scale(1.15);
+    transition: transform 0.2s ease;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"]:checked {
+    background-color: #ffffff;
+}
+/* FIN ESTILOS PARA CHECKBOXES DE CATEGORIAS */
+
+.XModales::backdrop,.XSModales::backdrop
+{
+background-color: rgba(0,0,0,.55);
+
+}
+
+.XModales,.XSModales
+{
+    width:100%;
+}
+
+.btn-alta-generica{
+    width: 100%;
+    height: 2em;
+    border: 1px solid #000000;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    background: #f99;
+    color: #fff;
+    text-decoration: none;
+    font-size: 10px;
+    font: icon;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    top: 0px;
+    border: 1px solid #000000;
+    -moz-border-radius: 7px;
+    -webkit-border-radius: 7px;
+    border-radius: 7px;
+}
+
+/* TAMAÑO GRANDE DE PANTALLA */
+
+@media (min-width:451px) and (max-width: 768px)
+{
+
+    .ClaseAmarillo{background-color: #efff00;}
+    .ClaseRojo{background-color: #ff0000;}
+    .ClaseVerde{background-color: #27ff00;}
+    
+
+.itemAcceso1A{
+    display:grid;
+	grid-template-areas: 'ita1A' 'ita2A' 'ita22A' 'ita3A'
+                         'ita4A' 'ita4A' 'ita4A' 'ita4A ' 'ita4A' 'ita4A';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 0.2rem;
+    margin: 2rem;
+    
+}
+
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+.itemcambioanio1{grid-area: cambioanio1;}
+.itemcambioanio2{grid-area: cambioanio2;}
+.itemcambioanio3{grid-area: cambioanio3;}
+
+.itemcambioanio31{grid-area: cambioanio31;}
+.itemcambioanio4{grid-area: cambioanio4;}
+
+
+.grillaCambioAnio{
+	display:grid;
+	grid-template-areas: 'cambioanio1' 'cambioanio2' 'cambioanio3'
+                          'cambioanio31' 'cambioanio4' 'cambioanio4';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+.itemdbback1{grid-area: dbback1;}
+.itemdbback2{grid-area: dbback2;}
+.itemdbback3{grid-area: dbback3;}
+.itemdbback4{grid-area: dbback4;}
+
+
+.grillaDBBack{
+	display:grid;
+	grid-template-areas: 'dbback1 dbback2 dbback3';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+
+
+/* configuracion pantalla media */
+.renglonEquipos
+{
+    width: 95%;
+    display: grid; 
+    grid-template-areas: 'renEQ1' 'renEQ2' 'renEQ3' 'renEQ4' 'renEQ5' 'renEQ6';
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* padding: 0.5rem; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+/* configuracion pantalla media de la clase */
+}
+
+.inputSearch{
+
+    width: 100%;
+}
+/* configuracion pantalla media de la clase */
+.renglonUbicacion
+{
+    display: grid; 
+    width: 95%;
+    grid-template-areas: 'renUB10' 'renUB11' 'renUB1' 'renUB2' 'renUB3' 'renUB4' 'renUB5' 'renUB6';
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    padding: 0.5rem;
+    /* margin-bottom: 1em; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+}
+
+
+
+}
+
+@media (max-width: 450px)
+{
+ 
+    .ClaseAmarillo{background-color: #efff00;}
+    .ClaseRojo{background-color: #ff0000;}
+    .ClaseVerde{background-color: #27ff00;}
+    
+    /*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+.itemcambioanio1{grid-area: cambioanio1;}
+.itemcambioanio2{grid-area: cambioanio2;}
+.itemcambioanio3{grid-area: cambioanio3;}
+
+.itemcambioanio31{grid-area: cambioanio31;}
+.itemcambioanio4{grid-area: cambioanio4;}
+
+.grillaCambioAnio{
+	display:grid;
+	grid-template-areas: 'cambioanio1 cambioanio2' 'cambioanio31 cambioanio4';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    margin: 2rem;
+    padding: 1rem;
+
+}
+/*INDEX PRIMER GRILLA, CAMBIO DE ANIO**/
+
+
+.itfotos1{ grid-area: itfotos1;}
+.itfotos2{ grid-area: itfotos2;}
+.itfotos3{ grid-area: itfotos3;}
+
+.itemAcceso1{
+
+    display:grid;
+	grid-template-areas: 'itfotos1 itfotos3' 'itfotos2 itfotos2';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 2rem;
+    margin: 2rem;
+    padding: 0.2rem;
+
+}
+
+.ita1A{ grid-area: ita1A;   margin: 0.4rem;}
+.ita2A{ grid-area: ita2A;   margin: 0.4rem;}
+    .ita22A{ grid-area: ita22A;   margin: 0.4rem;}
+    .ita22A SELECT { width: 100%;}
+
+.ita3A{ grid-area: ita3A;
+       margin: 0.4rem;
+       display: flex;
+       flex-direction: column;
+       flex-wrap: nowrap;
+    }
+
+.ita4A{ 
+    grid-area: ita4A;
+
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    grid-gap: 2rem;
+   margin: 0.4rem;
+}
+
+.itemAcceso1A{
+    display:grid;
+	grid-template-areas: 'ita1A ita2A ita2A' 'ita22A ita22A ita22A ' 'ita3A ita3A ita3A'  'ita4A ita4A ita4A';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color:white;
+	color:#040c31;
+    grid-gap: 0.2rem;
+    margin: 2rem;
+
+}
+/* GRILLA DE EQUIPOS CARGADOS DDEL AÑO*/
+
+
+/* GRILLA DE EQUIPOS CARGADOS DDEL AÑO*/
+.itequipo1A{ grid-area: itequipo1A;}
+.itequipo2A{ grid-area: itequipo2A;}
+    .itequipo3A{ grid-area: itequipo3A;}
+.itequipo4A{ grid-area: itequipo4A;}
+.itequipo5A{ grid-area: itequipo5A;}
+
+
+.itemAccesoEquipos1A{
+    display:grid;
+	grid-template-areas: 'itequipo1A' 'itequipo5A'  'itequipo2A' 'itequipo3A' 'itequipo4A';	
+     box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+     border-radius: 5px;
+	background-color: #040c31;
+	color:#fff;
+    grid-gap: 2rem;
+    padding: 1rem;
+}
+/* GRILLA DE EQUIPOS CARGADOS DDEL AÑO*/
+
+
+.iconosFunciones
+{
+	display: grid;
+	grid-template-areas: 'icon1 icon2 icon3' 'icon4 icon5 icon6' 'icon7 icon8 icon8';
+	color: #130d2d;
+	background-color: #fff;
+	margin-top: 1em;
+	padding: auto;
+    grid-gap: 0.2rem;
+		
+}
+
+.iconosFunciones DIV
+{
+	/*bordes redondeados*/
+		border: 1px solid #000000;
+		-moz-border-radius: 7px;
+		-webkit-border-radius: 7px;
+	/*bordes redondeados*/		    
+	width: 6em;
+	height: 3em;
+	font-style: italic;
+	text-align: center;
+	vertical-align: middle;
+	font-size: 1rem;
+
+}
+.iconosFunciones DIV SPAN{
+	text-overflow: ellipsis;    
+
+}
+
+/* aca deberia arreglarse la pantalla grande */
+/* INICIO DEL ESTILO DEL FORMULARIO PARA LA CARGA MULTIPLE DE PARTIDOS */
+.ForMultiplesPartidos
+{
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        margin-left: 2rem;
+        margin-right: 2rem;
+    /* configuracion general de la clase */
+
+}
+
+.Botonera
+{
+    /* configuracion FLEX */
+    display: flex;
+    flex-direction:row;
+    gap: 1rem;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: nowrap;
+    /* configuracion FLEX */
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        margin: 1rem;
+    /* configuracion general de la clase */
+
+}
+
+#conteopartidos
+{
+    width: 2em;
+    font-size: large;
+    font-style:italic;
+}
+
+.DatosPartido
+{
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* margin: 1rem; */
+/* configuracion general de la clase */
+
+}
+
+.Cabecera
+{
+    /* configuracion FLEX */    
+        justify-content:center;
+        align-items: center;
+        display: flex;
+        flex-direction:column;
+        gap: 2rem;
+        flex-wrap: nowrap;
+    /* configuracion FLEX */
+    /* configuracion general de la clase */
+        box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+        border-radius: 5px;
+        background-color: white;
+        color: #040c31;
+        margin: 1rem;
+    /* configuracion general de la clase */
+}
+
+.SetMaximosGrid
+{
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+
+
+.Botonera .btnCabecera
+{
+    font-size: 30px;
+    font-weight: 150;
+    padding: 3px;
+    text-decoration: none;
+    color: #fff;
+    border: 2px solid #0016b0;
+    border-radius: 6px;
+    background: #ed12a4;
+    box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);    
+}
+
+.Botonera .btnCabecera:hover
+{
+background-color: goldenrod;
+}
+
+.Botonera .btnNoCabecera
+{
+    font-size: 18px;
+    font-weight: 150;
+    padding: 3px;
+    text-decoration: none;
+    color: #fff;
+    border: 2px solid #0016b0;
+    border-radius: 6px;
+    background: #22c1e4;
+    box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);    
+}
+
+.Botonera .btnNoCabecera:hover
+{
+    background-color: goldenrod;
+}
+
+
+
+.DatosPartidoDetalle
+{
+    /* configuracion FLEX */    
+    justify-content:center;
+    align-items: center;
+
+    flex-direction:row;
+    flex-wrap: nowrap;
+/* configuracion FLEX */
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* configuracion general de la clase */
+}
+
+.DatosPartidoDetalle SELECT{height: 3em;}
+
+.itemDatosPartidoDetalle
+{
+    
+    /* configuracion FLEX */    
+    justify-content:center;
+    align-items: center;
+    display: flex;
+    flex-direction:column;
+    gap: 2rem;
+    flex-wrap: nowrap;
+/* configuracion FLEX */
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: rgb(78, 135, 189);
+    color: #040c31;
+    margin-bottom: 1em;
+    /* configuracion general de la clase */
+
+}
+
+.fechapartido
+{
+    width: 95%;
+    display: grid; 
+    grid-template-columns: 35% 65%;
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: rgb(233 62 200);
+    color: #040c31;
+    padding: 1rem;
+    /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+}
+
+.renHC1{grid-area: renHC1;}
+.renHC2{grid-area: renHC2;}
+.renHC3{grid-area: renHC3;}
+.renHC4{grid-area: renHC4;}
+.renHC5{grid-area: renHC5;}
+.renHC6{grid-area: renHC6;}
+.renHC7{grid-area: renHC7;}
+.renHC8{grid-area: renHC8;}
+.renHC9{grid-area: renHC9;}
+.renHC91{grid-area: renHC91;}
+.renHC10{grid-area: renHC10;}
+.renHC101{grid-area: renHC101;}
+
+.renHC11{grid-area: renHC11;}
+.renHC12{grid-area: renHC12;}
+.renHC13{grid-area: renHC13;}
+.renHC14{grid-area: renHC14;}
+
+
+.renglonHoraCat
+{
+    width: 95%;
+display: grid; 
+    grid-template-areas: 'renHC1 renHC1 renHC1 renHC1'
+                         'renHC2 renHC2 renHC2 renHC2'
+                         'renHC3 renHC4 renHC7 renHC8'
+                         'renHC5 renHC5 renHC5 renHC5'
+                         'renHC6 renHC6 renHC6 renHC6'
+                         'renHC9 renHC9 renHC91 renHC91'
+                         'renHC10 renHC10 renHC101 renHC101'
+                         'renHC11 renHC11 renHC12 renHC12'
+                         'renHC13 renHC13 renHC14 renHC14';
+
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* padding: 0.5rem; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+/* configuracion general de la clase */
+}
+
+.renEQ1{grid-area: renEQ1;}
+.renEQ2{grid-area: renEQ2;}
+.renEQ3{grid-area: renEQ3;}
+.renEQ4{grid-area: renEQ4;}
+.renEQ5{grid-area: renEQ5;}
+.renEQ6{grid-area: renEQ6;}
+.renEQ7{grid-area: renEQ7;}
+.renEQ8{grid-area: renEQ8;}
+
+.renglonEquiposABM{
+    width: 95%;
+    display: grid; 
+    grid-template-areas: 'renEQ1' 'renEQ2' 'renEQ3' 'renEQ4' 'renEQ5' 'renEQ6';
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* padding: 0.5rem; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+}
+
+.renglonEquipos
+{
+    width: 95%;
+    display: grid; 
+    grid-template-areas: 'renEQ1' 'renEQ2' 'renEQ3' 'renEQ4' 'renEQ5' 'renEQ6';
+/* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* padding: 0.5rem; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+/* configuracion general de la clase */
+}
+
+
+.renglonEquipos INPUT[TYPE="TEXT"]
+{
+    width: 100%;
+}
+
+
+.renglonUbicacionABM{
+    display: grid; 
+    width: 95%;
+    grid-template-areas: 'renUB8' 'renUB9' 'renUB10' 'renUB11' 'renUB1' 'renUB2' 'renUB3' 'renUB4' 'renUB5' 'renUB6';
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    /* padding: 1rem; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+
+}
+
+
+.renglonUbicacion
+{
+    display: grid; 
+    width: 95%;
+    grid-template-areas: 'renUB10' 'renUB11' 'renUB1' 'renUB2' 'renUB3' 'renUB4' 'renUB5' 'renUB6';
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    padding: 0.5rem;
+    /* margin-bottom: 1em; */
+    /* margin TOP LEFT BOTTOM RIGHT */
+    /* configuracion general de la clase */
+}
+/* se agrega la SEDE del CLUB PROPUESTO EN LA COMPETENCIA COMO SEDE AUNQUE NO JUEGUE*/
+.renUB8{grid-area: renUB8;}
+.renUB9{grid-area: renUB9;}
+
+/* se agrega la SEDE */
+    .renUB10{grid-area: renUB10;}
+    .renUB11{grid-area: renUB11;}
+
+.renUB1{grid-area: renUB1;}
+.renUB2{grid-area: renUB2;}
+.renUB3{grid-area: renUB3;}
+.renUB4{grid-area: renUB4;}
+.renUB5{grid-area: renUB5;}
+.renUB6{grid-area: renUB6;}
+
+
+
+.inputSets{width: 3em;height: 2em;}
+.Division
+{
+    /* configuracion general de la clase */
+    box-shadow: 0 8px 10px -4px rgba(0,0,0,.6);
+    border-radius: 5px;
+    background-color: white;
+    color: #040c31;
+    margin: 0.4rem;
+    width: 100%;
+/* configuracion general de la clase */
+}
+
+.Division LABEL{ display: inline; width: 2rem;}
+.Division SELECT{width: 50%;}
+/* aca deberia arreglarse la pantalla grande */
+/* FIN DEL ESTILO DEL FORMULARIO PARA LA CARGA MULTIPLE DE PARTIDOS */
+
+/* ESTILOS PARA CHECKBOXES DE CATEGORIAS */
+.containerCheckboxCategorias {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 0.8rem !important;
+    background-color: #007cff !important;
+    padding: 0.7rem 1rem !important;
+    border-radius: 5px !important;
+    align-items: center !important;
+    overflow-x: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #ffffff;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    height: auto !important;
+    padding: 0 !important;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #ffffff;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"]:hover {
+    transform: scale(1.15);
+    transition: transform 0.2s ease;
+}
+
+.containerCheckboxCategorias .checkboxLabelCategoria input[type="checkbox"]:checked {
+    background-color: #ffffff;
+}
+/* FIN ESTILOS PARA CHECKBOXES DE CATEGORIAS */
+
+/* MODAL GENERICO */
+.modal-overlay {
+    position: fixed !important;
+    inset: 0;
+    background-color: rgba(0,0,0,0.75);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999 !important;
+    pointer-events: auto !important;
+}
+
+.modal-panel {
+    position: relative !important;
+    z-index: 999999 !important;
+}
+
+.modal-panel {
+    position: relative;
+    width: min(95%, 680px);
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 16px 32px rgba(0,0,0,0.35);
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-close {
+    position: absolute;
+    top: 0.45rem;
+    right: 0.45rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    border: none;
+    background: #f64fa8;
+    color: #fff;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-title {
+    font-size: 1.16rem;
+    font-weight: 700;
+    color: #003366;
+}
+
+.modal-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+}
+
+.modal-body SELECT,
+.modal-body button {
+    width: 100%;
+    padding: 0.7rem 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.btn-alta-generica {
+    background: #f64fa8;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0.75rem;
+}
+
+.btn-alta-generica:hover {
+    opacity: 0.95;
+}
+}
+
